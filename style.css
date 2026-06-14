@@ -1,0 +1,128 @@
+html,
+body {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    height: 100vh;
+}
+body {
+    background: rgba(237, 237, 237, 1);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 1) 0%,
+        rgba(237, 237, 237, 1) 20%,
+        rgba(237, 237, 237, 1) 100%
+    );
+}
+
+main {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+.sidebar {
+    width: 160px;
+    padding: 10px;
+}
+.sidebar .logo {
+    text-align: center;
+    font-size: 50px;
+    height: 17%;
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sidebar .links {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 5px;
+}
+.sidebar .links a,
+.link {
+    text-decoration: none;
+    color: rgb(6, 69, 173);
+    font-size: 14px;
+}
+.sidebar .links span.subtitle {
+    margin-top: 20px;
+    color: rgb(84, 89, 93);
+    font-size: 14px;
+    background-image: linear-gradient(
+        to right,
+        rgba(200, 204, 209, 0) 0,
+        #c8ccd1 33%,
+        #c8ccd1 66%,
+        rgba(200, 204, 209, 0) 100%
+    );
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+hr.subtitle {
+    display: none;
+    width: 100%;
+    background-color: rgba(84, 89, 93, 0.1);
+    height: 0.01px;
+}
+.p-nav {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    width: calc(100%);
+    /*margin: 5px 0 0 ;*/
+}
+.p-nav .spacer {
+    flex: 1;
+    border-bottom: #a7d7f9 1px solid;
+}
+.p-nav .no-w {
+    padding: 1px;
+}
+.p-nav .small {
+    width: 10px;
+    border-bottom: #a7d7f9 1px solid;
+}
+.p-nav div {
+    /*border-left: 1px solid #a7d7f9;
+    border-right: 1px solid #a7d7f9;*/
+    background-image: linear-gradient(
+        to bottom,
+        rgba(167, 215, 249, 0) 0,
+        #a7d7f9 100%
+    );
+    background-repeat: no-repeat;
+    background-size: 1px 100%;
+    padding: 1px;
+}
+.p-nav div .inner {
+    padding: 10px 5px 5px 5px;
+    background-image: linear-gradient(to bottom, transparent 0, white 100%);
+    background-size: 100% 100%;
+}
+.rest {
+    border: 1px solid #a7d7f9;
+    height: 93%;
+    border-right: none;
+    background-color: white;
+    padding: 5px 15px;
+    border-top: none;
+}
+.content {
+    flex: 1;
+    margin: 10px;
+    margin-right: 0;
+}
+
+.title {
+    font-family: "Linux Libertine", "Georgia", "Times", "Source Serif 4", serif;
+}
+
+h1 {
+    font-weight: 500;
+    padding-bottom: 3px;
+    border-bottom: rgb(162, 169, 177) solid 1px;
+}
